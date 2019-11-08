@@ -1,4 +1,3 @@
-# Using and creating functional annotations
 You can either download existing functional annotation files, or create your own:
 
 ### Downloading existing functional annotation files
