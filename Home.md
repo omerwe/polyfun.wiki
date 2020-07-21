@@ -1,5 +1,5 @@
 # Overview of PolyFun
-The PolyFun software performs several main tasks (the top two tasks are the primary ones):
+The PolyFun software can perform several tasks (the top two tasks are the primary ones):
 1. **Computing prior causal probabilities based on functional annotations**. 
 2. **Functionally-informed fine-mapping, using either SuSiE or FINEMAP**.
 3. In addition, the PolyFun software provides a fully-functioning version of stratified of LD-score regression (adapted to python3), which you can use to estimate functional enrichment of functional annotations.
