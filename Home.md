@@ -1,5 +1,5 @@
 # Overview of PolyFun and PolyPred
-The PolyFun software can perform several tasks (the top two tasks are the primary ones):
+The PolyFun software can perform several tasks:
 1. **Computing prior causal probabilities based on functional annotations**. 
 2. **Functionally-informed fine-mapping, using either SuSiE or FINEMAP**.
 3. **Leveraging fine-mapping to improve trans-ethnic polygenic risk scores, using PolyPred.**
