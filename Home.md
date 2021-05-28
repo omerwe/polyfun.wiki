@@ -2,7 +2,7 @@
 The PolyFun software can perform several tasks (the top two tasks are the primary ones):
 1. **Computing prior causal probabilities based on functional annotations**. 
 2. **Functionally-informed fine-mapping, using either SuSiE or FINEMAP**.
-3. Leveraging fine-mapping to improve trans-ethnic polygenic risk scores, using PolyPred.
+3. **Leveraging fine-mapping to improve trans-ethnic polygenic risk scores, using PolyPred.**
 4. In addition, the PolyFun software provides a fully-functioning version of stratified of LD-score regression (adapted to python3), which you can use to estimate functional enrichment of functional annotations.
 
 You can find detailed instructions for each of these tasks on the relevant wiki page (using the menu on the right hand side). Below we provide a general overview of a recommended PolyFun workflow:
